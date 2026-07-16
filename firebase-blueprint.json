@@ -1,0 +1,197 @@
+{
+  "entities": {
+    "users": {
+      "fields": {
+        "id": { "type": "string" },
+        "email": { "type": "string" },
+        "name": { "type": "string" },
+        "avatar": { "type": "string" },
+        "skills": { "type": "array" },
+        "softSkills": { "type": "array" },
+        "interests": { "type": "array" },
+        "state": { "type": "string" },
+        "place": { "type": "string" },
+        "verified": { "type": "boolean" },
+        "verificationRequested": { "type": "boolean" },
+        "institution": { "type": "string" },
+        "bio": { "type": "string" },
+        "role": { "type": "string" },
+        "contact": { "type": "string" },
+        "createdAt": { "type": "timestamp" },
+        "online": { "type": "boolean" },
+        "lastActive": { "type": "timestamp" },
+        "banned": { "type": "boolean" }
+      }
+    },
+    "projects": {
+      "fields": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "skillsNeeded": { "type": "array" },
+        "skillsImportance": { "type": "map" },
+        "category": { "type": "string" },
+        "createdBy": { "type": "string" },
+        "creatorName": { "type": "string" },
+        "creatorAvatar": { "type": "string" },
+        "teamSize": { "type": "number" },
+        "maxTeamSize": { "type": "number" },
+        "status": { "type": "string" },
+        "members": { "type": "array" },
+        "groupChatActive": { "type": "boolean" },
+        "createdAt": { "type": "timestamp" }
+      }
+    },
+    "team_members": {
+      "fields": {
+        "id": { "type": "string" },
+        "projectId": { "type": "string" },
+        "userId": { "type": "string" },
+        "name": { "type": "string" },
+        "role": { "type": "string" },
+        "avatar": { "type": "string" },
+        "joinedAt": { "type": "timestamp" }
+      }
+    },
+    "join_requests": {
+      "fields": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "projectId": { "type": "string" },
+        "projectTitle": { "type": "string" },
+        "leaderId": { "type": "string" },
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "department": { "type": "string" },
+        "skills": { "type": "array" },
+        "resumeUrl": { "type": "string" },
+        "previousProjects": { "type": "array" },
+        "message": { "type": "string" },
+        "createdAt": { "type": "timestamp" },
+        "status": { "type": "string" },
+        "responseMessage": { "type": "string" }
+      }
+    },
+    "notifications": {
+      "fields": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "message": { "type": "string" },
+        "type": { "type": "string" },
+        "read": { "type": "boolean" },
+        "createdAt": { "type": "timestamp" },
+        "projectId": { "type": "string" }
+      }
+    },
+    "previous_projects": {
+      "fields": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "role": { "type": "string" },
+        "technologies": { "type": "array" },
+        "duration": { "type": "string" },
+        "githubUrl": { "type": "string" },
+        "demoUrl": { "type": "string" },
+        "paperUrl": { "type": "string" },
+        "imageUrl": { "type": "string" },
+        "completionDate": { "type": "string" }
+      }
+    },
+    "resumes": {
+      "fields": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "name": { "type": "string" },
+        "type": { "type": "string" },
+        "data": { "type": "string" },
+        "uploadedAt": { "type": "timestamp" }
+      }
+    },
+    "profile_photos": {
+      "fields": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "dataUrl": { "type": "string" },
+        "uploadedAt": { "type": "timestamp" }
+      }
+    },
+    "messages": {
+      "fields": {
+        "id": { "type": "string" },
+        "senderId": { "type": "string" },
+        "senderName": { "type": "string" },
+        "receiverId": { "type": "string" },
+        "content": { "type": "string" },
+        "createdAt": { "type": "timestamp" }
+      }
+    },
+    "project_group_messages": {
+      "fields": {
+        "id": { "type": "string" },
+        "projectId": { "type": "string" },
+        "senderId": { "type": "string" },
+        "senderName": { "type": "string" },
+        "senderAvatar": { "type": "string" },
+        "content": { "type": "string" },
+        "createdAt": { "type": "timestamp" }
+      }
+    },
+    "saved_articles": {
+      "fields": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "paperId": { "type": "string" },
+        "title": { "type": "string" },
+        "authors": { "type": "string" },
+        "summary": { "type": "string" },
+        "url": { "type": "string" },
+        "createdAt": { "type": "timestamp" }
+      }
+    },
+    "deadlines": {
+      "fields": {
+        "id": { "type": "string" },
+        "projectId": { "type": "string" },
+        "projectTitle": { "type": "string" },
+        "title": { "type": "string" },
+        "date": { "type": "string" },
+        "description": { "type": "string" },
+        "completed": { "type": "boolean" },
+        "userId": { "type": "string" }
+      }
+    },
+    "user_credentials": {
+      "fields": {
+        "userId": { "type": "string" },
+        "email": { "type": "string" },
+        "hash": { "type": "string" },
+        "salt": { "type": "string" },
+        "banned": { "type": "boolean" }
+      }
+    },
+    "system_config": {
+      "fields": {
+        "founderEmail": { "type": "string" },
+        "founderName": { "type": "string" },
+        "pin": { "type": "string" }
+      }
+    },
+    "site_errors": {
+      "fields": {
+        "id": { "type": "string" },
+        "errorMessage": { "type": "string" },
+        "errorStack": { "type": "string" },
+        "diagnosis": { "type": "string" },
+        "fileLocation": { "type": "string" },
+        "severity": { "type": "string" },
+        "remediationPatch": { "type": "string" },
+        "selfHealingAction": { "type": "string" },
+        "status": { "type": "string" },
+        "timestamp": { "type": "string" }
+      }
+    }
+  }
+}

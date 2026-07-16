@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://academic-project-teammate-finder-211697068969.us-west1.run.app/sitemap.xml

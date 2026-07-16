@@ -1,0 +1,6 @@
+{
+  "name": "Academic Project Teammate Finder",
+  "description": "A collaborative platform for students to find hackathon and project teammates, featuring skill matching, direct messaging, deadline tracking calendars, secure authentication, academic paper searching, and a specialized AI security defense system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
